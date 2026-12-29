@@ -4,7 +4,8 @@
 
 | Metric | Progress |
 | --- | --- |
-| Lessons completed | **9 / 138** |
+| Lessons completed | **10 / 138** |
+
 | Completion rate | **6%** |
 | Current focus | **L-10 — HTML Entities** |
 | Learning status | **Consistent progress 🚀** |
@@ -23,6 +24,10 @@
 ![Learning](https://img.shields.io/badge/Status-Learning-2ea44f?style=for-the-badge)
 
 > Learning, building, and documenting my web development journey one lesson at a time.
+
+## L-10: Audio and Video in HTML
+
+L-10 demonstrates the HTML `<video>` and `<audio>` elements with local MP4 and MP3 files. Open the [L-10 lesson](./L-10) to view the example. The video is stored in the L-10 folder, while the audio file is stored at the repository root.
 
 This repository contains my practice code, exercises, notes, and projects from the [Sigma Web Development Course playlist](https://youtube.com/playlist?list=PLu0W_9lII9agq5TrH9XLIKQvv0iaF2X3w) by CodeWithHarry.
 
