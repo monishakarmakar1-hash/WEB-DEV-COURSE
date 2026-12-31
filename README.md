@@ -1,85 +1,86 @@
-# 🌐 Web Development Journey
+# Web Development Journey
 
-## 📊 Learning Dashboard
+## Learning Dashboard
 
 | Metric | Progress |
 | --- | --- |
-| Lessons completed | **10 / 138** |
-
-| Completion rate | **6%** |
-| Current focus | **L-10 — HTML Entities** |
-| Learning status | **Consistent progress 🚀** |
-
-### 🔥 Consistency Rate
-
-```text
-█████████████████░░░ 83%
-```
-
-> Consistency is calculated from the lessons completed in this repository. I will update this dashboard whenever a new lesson is completed.
-
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Learning](https://img.shields.io/badge/Status-Learning-2ea44f?style=for-the-badge)
-
-> Learning, building, and documenting my web development journey one lesson at a time.
-
-## L-10: Audio and Video in HTML
-
-L-10 demonstrates the HTML `<video>` and `<audio>` elements with local MP4 and MP3 files. Open the [L-10 lesson](./L-10) to view the example. The video is stored in the L-10 folder, while the audio file is stored at the repository root.
+| Lessons covered | **13 / 138** |
+| Completion rate | **9%** |
+| Current focus | **L-13 - Entities, Code tag and more on HTML** |
+| Learning status | **Consistent progress** |
 
 This repository contains my practice code, exercises, notes, and projects from the [Sigma Web Development Course playlist](https://youtube.com/playlist?list=PLu0W_9lII9agq5TrH9XLIKQvv0iaF2X3w) by CodeWithHarry.
 
-## 📚 What I am learning
+## Repository Structure
 
-- HTML and semantic webpage structure
-- CSS styling, layouts, Flexbox, Grid, and responsive design
-- JavaScript fundamentals and browser interaction
-- Web performance and Core Web Vitals
-- Practical exercises and mini-projects
+| Folder | Files and assets |
+| --- | --- |
+| [L-01](./L-01) | `skeletal.html`, `style.css`, `script.js` |
+| [L-02](./L-02) | `skeletal2.html`, `style2.css` |
+| [L-03](./L-03) | `index.html`, `style.css`, `script.js` |
+| [L-04](./L-04) | `index.html`, `bookmark manager.html`, `style.css` |
+| [L-05](./L-05) | `index.html`, `skeletal.css`, `car.png` |
+| [L-06](./L-06) | `index.html` |
+| [L-07](./L-07) | `index.html` |
+| [L-08](./L-08) | `index.html`, `assignment01.html`, `style.css`, `styleassignment01.css`, `comprehensive list.txt` |
+| [L-09](./L-09) | `index.html`, `style.css` |
+| [L-10](./L-10) | `index.html`, `F1 TV Theme.mp3`, `istockphoto-2187870738-640_adpp_is.mp4` |
+| L-11 | No folder — concept-only lesson |
+| [L-12](./L-12) | `ques.html` |
+| [L-13](./L-13) | `index.html` |
 
-## 🗂️ Lesson Progress
+The repository root contains this `README.md`; lesson-specific files and media are kept inside their corresponding lesson folders.
 
-| My Lesson | Playlist Video | Topic | Status | Folder |
-| --- | --- | --- | --- | --- |
-| L-01 | Video 01 | A brief concept of how websites work | ✅ Completed | [Open L-01](./L-01) |
-| L-02 | Video 02 | My First HTML Website | ✅ Completed | [Open L-02](./L-02) |
-| L-03 | Video 03 | Basic Structure of an HTML Website | ✅ Completed | [Open L-03](./L-03) |
-| L-04 | Video 04 | Headings, Paragraphs, and Links | ✅ Completed | [Open L-04](./L-04) |
-| L-05 | Video 05 | Images, Lists, and Tables in HTML | ✅ Completed | [Open L-05](./L-05) |
-| L-06 | Video 06 | SEO and Core Web Vitals in HTML | ✅ Completed | [Open L-06](./L-06) |
-| L-07 | Video 07 | Forms and Input tags in HTML | ✅ Completed | [Open L-07](./L-07) |
-| L-08 | Video 08 | More HTML tags and form practice | ✅ Completed | [Open L-08](./L-08) |
-| L-09 | Video 09 | id and classes in HTML | ✅ Completed | [Open L-09](./L-09) |
+## What I am learning
 
-## 🚀 How to explore this repository
+- How websites work and how to set up a development environment
+- HTML structure, headings, paragraphs, links, images, lists, and tables
+- SEO, Core Web Vitals, forms, input elements, and semantic HTML
+- Inline and block elements, IDs, classes, audio, video, and other media
+- HTML entities, code tags, quotation tags, and other HTML features
+- CSS styling, layouts, Flexbox, Grid, responsive design, and JavaScript fundamentals in later lessons
+
+## Lesson Progress
+
+| Lesson | Playlist topic | Status | Repository folder |
+| --- | --- | --- | --- |
+| L-01 | Installing VS Code and how websites work | Completed | [Open L-01](./L-01) |
+| L-02 | Your first HTML website | Completed | [Open L-02](./L-02) |
+| L-03 | Basic structure of an HTML website | Completed | [Open L-03](./L-03) |
+| L-04 | Headings, paragraphs, and links | Completed | [Open L-04](./L-04) |
+| L-05 | Images, lists, and tables in HTML | Completed | [Open L-05](./L-05) |
+| L-06 | SEO and Core Web Vitals in HTML | Completed | [Open L-06](./L-06) |
+| L-07 | Forms and input tags in HTML | Completed | [Open L-07](./L-07) |
+| L-08 | Inline and block elements in HTML | Completed | [Open L-08](./L-08) |
+| L-09 | IDs and classes in HTML | Completed | [Open L-09](./L-09) |
+| L-10 | Video, audio, and media in HTML | Completed | [Open L-10](./L-10) |
+| L-11 | Semantic tags in HTML | Concept only - no code folder | - |
+| L-12 | Exercise 1 - Pure HTML media player | Completed | [Open L-12](./L-12) |
+| L-13 | Entities, code tag, and more on HTML | Completed | [Open L-13](./L-13) |
+
+## How to explore this repository
 
 1. Open a lesson folder from the table above.
-2. Read the HTML, CSS, and JavaScript files.
-3. Open the HTML file in a browser or use Live Server in VS Code.
-4. Check each lesson as I complete more exercises and projects.
+2. Read the HTML, CSS, JavaScript, and notes files.
+3. Open an HTML file in a browser or use Live Server in VS Code.
+4. Continue updating this README as more lessons, exercises, and projects are completed.
 
-## 🧭 My Learning Principles
+## Learning Principles
 
-- Build something for every lesson.
+- Build something for every practical lesson.
 - Keep the code simple, readable, and explainable.
 - Review mistakes instead of hiding them.
 - Commit progress regularly.
 - Improve one small skill every day.
 
-## 📺 Course Playlist
+## Course Playlist
 
 [Watch the complete playlist on YouTube](https://youtube.com/playlist?list=PLu0W_9lII9agq5TrH9XLIKQvv0iaF2X3w)
 
-## 🌱 Goal
+## Latest Lesson
 
-To build a strong foundation in frontend development through consistent practice and progressively larger projects.
-
-### Latest Lesson
-
-L-09 has been completed and pushed to GitHub. Explore the [L-09 lesson files](./L-09), including the [id and classes example](./L-09/index.html).
+L-13 has been completed. Explore the [L-13 lesson files](./L-13), including the [entities and code tags example](./L-13/index.html).
 
 ---
 
-Made with curiosity, practice, and lots of debugging 💻✨
+Made with curiosity, practice, and lots of debugging.
